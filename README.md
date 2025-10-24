@@ -2,7 +2,7 @@
 
 ### Instructor and Backend Developer
 
-- 🔭 I'm currently working on **LMS System**
+- 🔭 I'm currently working on an **LMS System**
 
 - 🌱 I'm currently learning **AWS services, and Android Development **
 
